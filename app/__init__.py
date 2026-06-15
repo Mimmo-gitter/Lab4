@@ -1,0 +1,1 @@
+"""University Management System — Application Package"""
